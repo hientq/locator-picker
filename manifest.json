@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Locator Picker",
+  "version": "1.0",
+  "description": "Hover and click any element to generate clean, ranked locators instantly.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Locator Picker"
+  }
+}
